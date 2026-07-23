@@ -1,6 +1,6 @@
 # BERS - Barangay Emergency Response System
 
-A Windows Forms desktop application for barangay emergency management built with C# .NET and MS Access database.
+A Windows Forms desktop application for barangay emergency management built with C# .NET and Microsoft Access database.
 
 ## Features
 
